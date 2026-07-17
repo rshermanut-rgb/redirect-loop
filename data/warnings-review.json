@@ -1,0 +1,126 @@
+{
+  "defaultScenarioId": "calm",
+  "source": {
+    "factionId": "MERIDIAN",
+    "status": "UNUSUAL_READING",
+    "eventType": "MERIDIAN_ANOMALY_DETECTED",
+    "eventId": "research-event-001",
+    "detectedTick": 3600,
+    "sourceContractId": "foundry-plates-01",
+    "sourceTradeEventId": "warnings-review-trade-event-004",
+    "sourceTradeCompletedTick": 3500
+  },
+  "stages": [
+    {
+      "id": "SENSOR_PULSE",
+      "tick": 4200,
+      "eventType": "WARNING_SENSOR_PULSE"
+    },
+    {
+      "id": "SKY_SHIFT",
+      "tick": 4350,
+      "eventType": "WARNING_SKY_SHIFT"
+    },
+    {
+      "id": "SHADOW_PASS",
+      "tick": 4500,
+      "eventType": "WARNING_SHADOW_PASS"
+    },
+    {
+      "id": "SIGNAL_BREAKUP",
+      "tick": 4650,
+      "eventType": "WARNING_SIGNAL_BREAKUP"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "calm",
+      "targetTick": 0,
+      "includeResearchDetection": false,
+      "expectedStatus": "CALM",
+      "expectedStageId": null,
+      "expectedEventTypes": [],
+      "paused": false,
+      "reset": false
+    },
+    {
+      "id": "awaiting-warning",
+      "targetTick": 4199,
+      "includeResearchDetection": true,
+      "expectedStatus": "CALM",
+      "expectedStageId": null,
+      "expectedEventTypes": [],
+      "paused": true,
+      "reset": false
+    },
+    {
+      "id": "sensor-pulse",
+      "targetTick": 4200,
+      "includeResearchDetection": true,
+      "expectedStatus": "SENSOR_PULSE",
+      "expectedStageId": "SENSOR_PULSE",
+      "expectedEventTypes": ["WARNING_SENSOR_PULSE"],
+      "paused": true,
+      "reset": false
+    },
+    {
+      "id": "sky-shift",
+      "targetTick": 4350,
+      "includeResearchDetection": true,
+      "expectedStatus": "SKY_SHIFT",
+      "expectedStageId": "SKY_SHIFT",
+      "expectedEventTypes": ["WARNING_SENSOR_PULSE", "WARNING_SKY_SHIFT"],
+      "paused": true,
+      "reset": false
+    },
+    {
+      "id": "shadow-pass",
+      "targetTick": 4500,
+      "includeResearchDetection": true,
+      "expectedStatus": "SHADOW_PASS",
+      "expectedStageId": "SHADOW_PASS",
+      "expectedEventTypes": [
+        "WARNING_SENSOR_PULSE",
+        "WARNING_SKY_SHIFT",
+        "WARNING_SHADOW_PASS"
+      ],
+      "paused": true,
+      "reset": false
+    },
+    {
+      "id": "signal-breakup",
+      "targetTick": 4650,
+      "includeResearchDetection": true,
+      "expectedStatus": "SIGNAL_BREAKUP",
+      "expectedStageId": "SIGNAL_BREAKUP",
+      "expectedEventTypes": [
+        "WARNING_SENSOR_PULSE",
+        "WARNING_SKY_SHIFT",
+        "WARNING_SHADOW_PASS",
+        "WARNING_SIGNAL_BREAKUP"
+      ],
+      "paused": true,
+      "reset": false
+    },
+    {
+      "id": "paused-before-shadow",
+      "targetTick": 4499,
+      "includeResearchDetection": true,
+      "expectedStatus": "SKY_SHIFT",
+      "expectedStageId": "SKY_SHIFT",
+      "expectedEventTypes": ["WARNING_SENSOR_PULSE", "WARNING_SKY_SHIFT"],
+      "paused": true,
+      "reset": false
+    },
+    {
+      "id": "reset",
+      "targetTick": 0,
+      "includeResearchDetection": false,
+      "expectedStatus": "CALM",
+      "expectedStageId": null,
+      "expectedEventTypes": [],
+      "paused": false,
+      "reset": true
+    }
+  ]
+}

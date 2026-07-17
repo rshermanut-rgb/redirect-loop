@@ -1,0 +1,109 @@
+{
+  "defaultScenarioId": "offer-locked",
+  "scenarios": [
+    {
+      "id": "offer-locked",
+      "foundryReady": false,
+      "accepted": false,
+      "stationCargo": 0,
+      "storagePlates": 4,
+      "packetProgressTicks": 0,
+      "paused": false,
+      "reset": false
+    },
+    {
+      "id": "offer-available",
+      "foundryReady": true,
+      "accepted": false,
+      "stationCargo": 0,
+      "storagePlates": 4,
+      "packetProgressTicks": 0,
+      "paused": false,
+      "reset": false
+    },
+    {
+      "id": "contract-accepted",
+      "foundryReady": true,
+      "accepted": true,
+      "stationCargo": 0,
+      "storagePlates": 4,
+      "packetProgressTicks": 0,
+      "paused": false,
+      "reset": false
+    },
+    {
+      "id": "station-loading",
+      "foundryReady": true,
+      "accepted": true,
+      "stationCargo": 2,
+      "storagePlates": 1,
+      "conveyorItem": {
+        "resourceId": "metal-plates",
+        "progressTicks": 5
+      },
+      "packetProgressTicks": 0,
+      "paused": false,
+      "reset": false
+    },
+    {
+      "id": "station-ready",
+      "foundryReady": true,
+      "accepted": true,
+      "stationCargo": 4,
+      "storagePlates": 0,
+      "packetProgressTicks": 0,
+      "paused": true,
+      "reset": false
+    },
+    {
+      "id": "packet-in-transit",
+      "foundryReady": true,
+      "accepted": true,
+      "stationCargo": 0,
+      "storagePlates": 0,
+      "packetProgressTicks": 15,
+      "paused": false,
+      "reset": false
+    },
+    {
+      "id": "trade-completed",
+      "foundryReady": true,
+      "accepted": true,
+      "stationCargo": 0,
+      "storagePlates": 0,
+      "packetProgressTicks": 30,
+      "paused": false,
+      "reset": false
+    },
+    {
+      "id": "insufficient-cargo",
+      "foundryReady": true,
+      "accepted": true,
+      "stationCargo": 3,
+      "storagePlates": 0,
+      "packetProgressTicks": 0,
+      "paused": false,
+      "reset": false
+    },
+    {
+      "id": "paused-in-transit",
+      "foundryReady": true,
+      "accepted": true,
+      "stationCargo": 0,
+      "storagePlates": 0,
+      "packetProgressTicks": 15,
+      "paused": true,
+      "reset": false
+    },
+    {
+      "id": "reset-offer-locked",
+      "foundryReady": false,
+      "accepted": false,
+      "stationCargo": 0,
+      "storagePlates": 4,
+      "packetProgressTicks": 0,
+      "paused": false,
+      "reset": true
+    }
+  ]
+}

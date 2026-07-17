@@ -1,0 +1,15 @@
+{
+  "faction": {
+    "ownerId": "MERIDIAN",
+    "displayName": "Meridian Research Directorate"
+  },
+  "initialStatus": "MONITORING",
+  "anomalyResponse": {
+    "sourceContractId": "foundry-plates-01",
+    "sourceEventType": "TRADE_CONTRACT_COMPLETED",
+    "minimumTick": 3600,
+    "delayAfterTradeTicks": 20,
+    "nextStatus": "UNUSUAL_READING",
+    "eventType": "MERIDIAN_ANOMALY_DETECTED"
+  }
+}

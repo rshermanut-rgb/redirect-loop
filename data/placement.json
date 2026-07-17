@@ -1,0 +1,87 @@
+{
+  "items": [
+    {
+      "id": "generator",
+      "name": "BIOMASS GENERATOR",
+      "iconAsset": "buildIconGenerator",
+      "ghostAsset": "ghostGenerator",
+      "worldAsset": "biomassGenerator",
+      "shortcut": "1",
+      "footprint": { "width": 2, "height": 2 },
+      "purpose": "SUPPLIES POWER",
+      "requirement": "OPEN GROUND"
+    },
+    {
+      "id": "extractor",
+      "name": "IRON EXTRACTOR",
+      "iconAsset": "buildIconExtractor",
+      "ghostAsset": "ghostExtractor",
+      "worldAsset": "ironExtractor",
+      "shortcut": "2",
+      "footprint": { "width": 2, "height": 2 },
+      "purpose": "EXTRACTS IRON",
+      "requirement": "IRON DEPOSIT"
+    },
+    {
+      "id": "smelter",
+      "name": "SMELTER",
+      "iconAsset": "buildIconSmelter",
+      "ghostAsset": "ghostSmelter",
+      "worldAsset": "smelter",
+      "shortcut": "3",
+      "footprint": { "width": 2, "height": 2 },
+      "purpose": "MAKES IRON PLATES",
+      "requirement": "OPEN GROUND"
+    },
+    {
+      "id": "storage",
+      "name": "STORAGE",
+      "iconAsset": "buildIconStorage",
+      "ghostAsset": "ghostStorage",
+      "worldAsset": "storage",
+      "shortcut": "4",
+      "footprint": { "width": 2, "height": 2 },
+      "purpose": "HOLDS MATERIALS",
+      "requirement": "OPEN GROUND"
+    },
+    {
+      "id": "conveyor",
+      "name": "CONVEYOR",
+      "iconAsset": "buildIconConveyor",
+      "ghostAsset": "ghostConveyor",
+      "worldAsset": "conveyor",
+      "worldFrame": 0,
+      "shortcut": "5",
+      "footprint": { "width": 1, "height": 1 },
+      "purpose": "MOVES ITEMS",
+      "requirement": "OPEN GROUND"
+    },
+    {
+      "id": "trade-station",
+      "name": "TRADE STATION",
+      "iconAsset": "buildIconTradeStation",
+      "ghostAsset": "ghostTradeStation",
+      "worldAsset": "tradeStation",
+      "worldFrame": 0,
+      "shortcut": "6",
+      "footprint": { "width": 2, "height": 2 },
+      "purpose": "DELIVERS PLATES",
+      "requirement": "OPEN GROUND"
+    }
+  ],
+  "cancel": {
+    "id": "cancel",
+    "name": "CANCEL PLACEMENT",
+    "iconAsset": "buildIconCancel",
+    "shortcut": "ESC",
+    "purpose": "CANCEL CURRENT ITEM",
+    "requirement": "PRESS AGAIN TO CLOSE"
+  },
+  "layout": {
+    "menu": { "x": 16, "y": 208, "width": 352, "height": 46 },
+    "openButton": { "x": 356, "y": 208, "width": 12, "height": 28 },
+    "slots": { "x": 24, "y": 216, "size": 20, "stride": 22, "count": 7 },
+    "shortcutsY": 240,
+    "text": { "x": 188, "line1Y": 216, "line2Y": 229, "line3Y": 242, "maxX": 368 }
+  }
+}

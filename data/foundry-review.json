@@ -1,0 +1,29 @@
+{
+  "defaultScenarioId": "phase-0-core",
+  "scenarios": [
+    { "id": "phase-0-core", "timingMode": "ordinary", "targetTick": 0, "storageQuantity": 0, "paused": false },
+    { "id": "construction-site-active", "timingMode": "ordinary", "targetTick": 460, "storageQuantity": 0, "paused": false },
+    { "id": "phase-1-extraction", "timingMode": "ordinary", "targetTick": 500, "storageQuantity": 0, "paused": false },
+    { "id": "phase-2-processing", "timingMode": "ordinary", "targetTick": 1120, "storageQuantity": 0, "paused": false },
+    {
+      "id": "ore-moving",
+      "timingMode": "ordinary",
+      "targetTick": 1200,
+      "storageQuantity": 0,
+      "paused": false,
+      "simulationSeed": { "resourceId": "iron-ore", "siteId": "foundry-ore-belt", "movementProgressTicks": 5 }
+    },
+    { "id": "phase-3-annex", "timingMode": "ordinary", "targetTick": 1880, "storageQuantity": 0, "paused": false },
+    {
+      "id": "storage-receiving-plates",
+      "timingMode": "ordinary",
+      "targetTick": 2000,
+      "storageQuantity": 2,
+      "paused": false,
+      "simulationSeed": { "resourceId": "metal-plates", "siteId": "foundry-plate-belt", "movementProgressTicks": 8 }
+    },
+    { "id": "phase-4-trade-ready", "timingMode": "ordinary", "targetTick": 2400, "storageQuantity": 3, "paused": false },
+    { "id": "paused-mid-construction", "timingMode": "ordinary", "targetTick": 455, "storageQuantity": 0, "paused": true },
+    { "id": "reset-phase-0", "timingMode": "ordinary", "targetTick": 0, "storageQuantity": 0, "paused": false }
+  ]
+}

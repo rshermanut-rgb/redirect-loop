@@ -1,0 +1,23 @@
+{
+  "initialStanding": 0,
+  "contracts": [
+    {
+      "id": "foundry-plates-01",
+      "factionId": "FOUNDRY",
+      "unlockEventType": "FOUNDRY_TRADE_READY",
+      "stationOwnerId": "PLAYER",
+      "stationBuildingType": "trade-station",
+      "requiredCargo": {
+        "resourceId": "metal-plates",
+        "quantity": 4
+      },
+      "reward": {
+        "resourceId": "circuits",
+        "quantity": 2
+      },
+      "standingDelta": 1,
+      "packetDurationTicks": 30,
+      "completionLimit": 1
+    }
+  ]
+}

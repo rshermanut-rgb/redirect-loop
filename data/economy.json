@@ -1,0 +1,88 @@
+{
+  "resources": [
+    {
+      "id": "biomass",
+      "displayName": "Biomass",
+      "hudLabel": "BIOMASS",
+      "costCode": "B",
+      "iconAsset": "construction",
+      "startingQuantity": 8
+    },
+    {
+      "id": "iron-ore",
+      "displayName": "Iron Ore",
+      "hudLabel": "IRON ORE",
+      "costCode": "O",
+      "iconAsset": "ore",
+      "startingQuantity": 0
+    },
+    {
+      "id": "metal-plates",
+      "displayName": "Metal Plates",
+      "hudLabel": "M PLATES",
+      "costCode": "P",
+      "iconAsset": "plate",
+      "startingQuantity": 48
+    },
+    {
+      "id": "circuits",
+      "displayName": "Circuits",
+      "hudLabel": "CIRCUITS",
+      "costCode": "C",
+      "iconAsset": "sensor",
+      "startingQuantity": 3
+    }
+  ],
+  "buildingTypes": [
+    {
+      "id": "headquarters",
+      "cost": [],
+      "power": { "supply": 0, "demand": 0 }
+    },
+    {
+      "id": "generator",
+      "cost": [
+        { "resourceId": "metal-plates", "quantity": 8 },
+        { "resourceId": "biomass", "quantity": 6 },
+        { "resourceId": "circuits", "quantity": 2 }
+      ],
+      "power": { "supply": 4, "demand": 0 }
+    },
+    {
+      "id": "extractor",
+      "cost": [
+        { "resourceId": "metal-plates", "quantity": 8 },
+        { "resourceId": "circuits", "quantity": 1 }
+      ],
+      "power": { "supply": 0, "demand": 2 }
+    },
+    {
+      "id": "smelter",
+      "cost": [
+        { "resourceId": "metal-plates", "quantity": 8 }
+      ],
+      "power": { "supply": 0, "demand": 2 }
+    },
+    {
+      "id": "storage",
+      "cost": [
+        { "resourceId": "metal-plates", "quantity": 6 }
+      ],
+      "power": { "supply": 0, "demand": 0 }
+    },
+    {
+      "id": "conveyor",
+      "cost": [
+        { "resourceId": "metal-plates", "quantity": 1 }
+      ],
+      "power": { "supply": 0, "demand": 0 }
+    },
+    {
+      "id": "trade-station",
+      "cost": [
+        { "resourceId": "metal-plates", "quantity": 4 }
+      ],
+      "power": { "supply": 0, "demand": 0 }
+    }
+  ]
+}

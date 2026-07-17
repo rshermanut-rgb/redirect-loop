@@ -1,0 +1,18 @@
+Use case: stylized-concept
+Asset type: coordinated pixel-art warning-effects sprite-sheet source for a browser strategy game
+Input images: Image 1 is `assets/visual/generated/milestone-11-research-detection-family-source.png`, used as style reference only for pixel density, selective navy outlines, cool steel/cyan palette, upper-left lighting, and Game Boy Color-era sophistication; do not copy its objects or composition.
+Primary request: Create one clean production source sheet containing four coordinated asset families for the pre-catastrophe warning sequence.
+Scene/backdrop: perfectly flat solid #ff00ff chroma-key background, one uniform color with no shadows, gradients, texture, reflections, floor, or lighting variation.
+Style/medium: crisp hand-authored retro pixel art, sophisticated late handheld strategy game, chunky clusters, no antialiasing, no smooth gradients, hard one-pixel edges, approximately 32-color shared palette.
+Composition/framing: generous padding between every item; arrange families in separate rows.
+Row 1: six registered square cyan sensor-pulse effect frames, expanding from a tight mechanical receiver trace to a broken energetic pulse, same center and silhouette registration, no sensor building inside.
+Row 2: four registered wide diagonal terrain-shadow frames, an ominous irregular airborne shadow moving upper-right to lower-left, cool navy and desaturated blue-green dither, hard-edged, no asteroid visible.
+Row 3: four small readable mechanical warning badges: cyan noisy trace, amber sky shift, dark moving shadow, red-cyan signal breakup; each has a square compact silhouette and same outer frame.
+Row 4: eight long thin localized horizontal glitch-strip motifs made from displaced pixel fragments, cyan/amber/navy palette, broken transparent gaps, no full-screen noise.
+Lighting/mood: upper-left light on badge metal only; warning tension rises from cool scientific cyan to restrained amber and dark navy, never using the full catastrophe white-hot palette.
+Constraints: flat #ff00ff background must remain completely uniform; do not use #ff00ff in any sprite; no text, letters, numbers, logos, watermark, UI cards, circles made as smooth vector graphics, modern neon glow, blur, soft transparency, particles, asteroid, impact, explosion, fire, destruction, smoke, or screen flash. Keep all families visually related to the reference without tracing or reproducing its exact artwork.
+
+Built-in image generation output:
+`assets/visual/generated/milestone-12-warning-family-source.png`
+
+The source sheet is not consumed directly. `scripts/extract_milestone_12_assets.py` crops, scales, master-palette maps, hard-alpha keys, and registers the final runtime sheets.

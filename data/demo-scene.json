@@ -1,0 +1,620 @@
+{
+  "internalResolution": [
+    480,
+    270
+  ],
+  "viewport": {
+    "x": 16,
+    "y": 16,
+    "columns": 28,
+    "rows": 12,
+    "tileSize": 16
+  },
+  "map": {
+    "columns": 40,
+    "rows": 24
+  },
+  "initialCamera": {
+    "x": 96,
+    "y": 96
+  },
+  "cameraSpeed": 96,
+  "terrainSeedOffset": {
+    "x": -6,
+    "y": -6
+  },
+  "islandRows": [
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+    "~~ggg~~~~~~~~gggggggggggg~~~~~~~~~~~gg~~",
+    "~gggg~~~~~~gggggggggggggggg~~~~~~~~gggg~",
+    "~gggg~~~~~gggggggggggggggggg~~~~~~~gggg~",
+    "~~ggg~~~~~~~gggggggggggggg~~~~~~~~~~gg~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~gggggggggggg~~~~~~~~~~~~~~",
+    "~~ggg~~~~~~gggggggggggggggggg~~~~~~ggg~~",
+    "~gggg~~~~gggggggggggggggggggggg~~~~gggg~",
+    "~gggg~~~gggggggggggggggggggggggg~~~gggg~",
+    "~gggg~~gggggggggggggggggggggggggg~~gggg~",
+    "~gggg~~gggggggggggggggggggggggggg~~gggg~",
+    "~gggg~~gggggggggggggggggggggggggg~~gggg~",
+    "~gggg~~gggggggggggggggggggggggggg~~gggg~",
+    "~gggg~~gggggggggggggggggggggggggg~~gggg~",
+    "~gggg~~~gggggggggggggggggggggggg~~~gggg~",
+    "~gggg~~~~~gggggggggggggggggggg~~~~~gggg~",
+    "~~~~~~~~~~~~~gggggggggggggg~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+    "~~ggg~~~~~~~gggggggggggggg~~~~~~~~~~gg~~",
+    "~gggg~~~~~gggggggggggggggggg~~~~~~~gggg~",
+    "~gggg~~~~~~gggggggggggggggg~~~~~~~~gggg~",
+    "~~ggg~~~~~~~~gggggggggggg~~~~~~~~~~~gg~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+  ],
+  "roads": [
+    [
+      10,
+      10,
+      0
+    ],
+    [
+      11,
+      10,
+      0
+    ],
+    [
+      12,
+      10,
+      0
+    ],
+    [
+      13,
+      10,
+      0
+    ],
+    [
+      14,
+      10,
+      0
+    ],
+    [
+      15,
+      10,
+      0
+    ],
+    [
+      16,
+      10,
+      0
+    ],
+    [
+      17,
+      10,
+      0
+    ],
+    [
+      18,
+      10,
+      0
+    ],
+    [
+      19,
+      10,
+      0
+    ],
+    [
+      20,
+      10,
+      0
+    ],
+    [
+      21,
+      10,
+      0
+    ],
+    [
+      22,
+      10,
+      0
+    ],
+    [
+      23,
+      10,
+      0
+    ],
+    [
+      24,
+      10,
+      0
+    ],
+    [
+      25,
+      10,
+      0
+    ],
+    [
+      26,
+      10,
+      0
+    ],
+    [
+      27,
+      10,
+      0
+    ],
+    [
+      28,
+      10,
+      0
+    ],
+    [
+      29,
+      10,
+      0
+    ],
+    [
+      30,
+      10,
+      0
+    ],
+    [
+      14,
+      11,
+      2
+    ],
+    [
+      14,
+      12,
+      2
+    ],
+    [
+      14,
+      13,
+      2
+    ],
+    [
+      14,
+      14,
+      2
+    ],
+    [
+      13,
+      3,
+      0
+    ],
+    [
+      14,
+      3,
+      0
+    ],
+    [
+      15,
+      3,
+      0
+    ],
+    [
+      16,
+      3,
+      0
+    ],
+    [
+      17,
+      3,
+      0
+    ],
+    [
+      18,
+      3,
+      0
+    ],
+    [
+      19,
+      3,
+      0
+    ],
+    [
+      20,
+      3,
+      0
+    ],
+    [
+      21,
+      3,
+      0
+    ],
+    [
+      22,
+      3,
+      0
+    ],
+    [
+      23,
+      3,
+      0
+    ],
+    [
+      24,
+      3,
+      0
+    ],
+    [
+      13,
+      20,
+      0
+    ],
+    [
+      14,
+      20,
+      0
+    ],
+    [
+      15,
+      20,
+      0
+    ],
+    [
+      16,
+      20,
+      0
+    ],
+    [
+      17,
+      20,
+      0
+    ],
+    [
+      18,
+      20,
+      0
+    ],
+    [
+      19,
+      20,
+      0
+    ],
+    [
+      20,
+      20,
+      0
+    ],
+    [
+      21,
+      20,
+      0
+    ],
+    [
+      22,
+      20,
+      0
+    ],
+    [
+      23,
+      20,
+      0
+    ],
+    [
+      24,
+      20,
+      0
+    ],
+    [
+      3,
+      9,
+      2
+    ],
+    [
+      3,
+      10,
+      2
+    ],
+    [
+      3,
+      11,
+      2
+    ],
+    [
+      3,
+      12,
+      2
+    ],
+    [
+      3,
+      13,
+      2
+    ],
+    [
+      3,
+      14,
+      2
+    ],
+    [
+      36,
+      9,
+      2
+    ],
+    [
+      36,
+      10,
+      2
+    ],
+    [
+      36,
+      11,
+      2
+    ],
+    [
+      36,
+      12,
+      2
+    ],
+    [
+      36,
+      13,
+      2
+    ],
+    [
+      36,
+      14,
+      2
+    ]
+  ],
+  "conveyors": [],
+  "ironDeposits": [
+    {
+      "x": 16,
+      "y": 14,
+      "name": "Iron Deposit",
+      "availability": "player-claimable"
+    },
+    {
+      "x": 18,
+      "y": 2,
+      "name": "Iron Deposit",
+      "availability": "unavailable"
+    },
+    {
+      "x": 2,
+      "y": 12,
+      "name": "Iron Deposit",
+      "availability": "unavailable"
+    },
+    {
+      "x": 37,
+      "y": 12,
+      "name": "Iron Deposit",
+      "availability": "unavailable"
+    },
+    {
+      "x": 21,
+      "y": 21,
+      "name": "Iron Deposit",
+      "availability": "unavailable"
+    }
+  ],
+  "sceneryCollision": {
+    "trees": true,
+    "details": true
+  },
+  "trees": [
+    [
+      9,
+      9,
+      0
+    ],
+    [
+      12,
+      8,
+      1
+    ],
+    [
+      9,
+      15,
+      2
+    ],
+    [
+      29,
+      15,
+      3
+    ],
+    [
+      32,
+      12,
+      4
+    ],
+    [
+      30,
+      8,
+      5
+    ],
+    [
+      2,
+      2,
+      0
+    ],
+    [
+      12,
+      2,
+      1
+    ],
+    [
+      26,
+      3,
+      2
+    ],
+    [
+      37,
+      2,
+      3
+    ],
+    [
+      2,
+      8,
+      4
+    ],
+    [
+      3,
+      15,
+      5
+    ],
+    [
+      37,
+      8,
+      1
+    ],
+    [
+      36,
+      15,
+      2
+    ],
+    [
+      2,
+      21,
+      3
+    ],
+    [
+      12,
+      21,
+      4
+    ],
+    [
+      26,
+      21,
+      5
+    ],
+    [
+      37,
+      21,
+      0
+    ]
+  ],
+  "details": [
+    [
+      11,
+      16,
+      0
+    ],
+    [
+      13,
+      15,
+      2
+    ],
+    [
+      17,
+      8,
+      4
+    ],
+    [
+      23,
+      8,
+      1
+    ],
+    [
+      31,
+      15,
+      5
+    ],
+    [
+      4,
+      3,
+      0
+    ],
+    [
+      15,
+      2,
+      1
+    ],
+    [
+      23,
+      4,
+      2
+    ],
+    [
+      35,
+      3,
+      3
+    ],
+    [
+      2,
+      11,
+      4
+    ],
+    [
+      38,
+      13,
+      5
+    ],
+    [
+      4,
+      20,
+      0
+    ],
+    [
+      18,
+      22,
+      1
+    ],
+    [
+      36,
+      20,
+      2
+    ]
+  ],
+  "buildings": [
+    {
+      "asset": "playerHeadquarters",
+      "owner": "player",
+      "buildingType": "headquarters",
+      "x": 10,
+      "y": 12,
+      "label": "PLAYER",
+      "name": "Player Headquarters",
+      "footprint": {
+        "offsetX": 0,
+        "offsetY": -1,
+        "width": 3,
+        "height": 3
+      }
+    },
+    {
+      "asset": "researchSensor",
+      "owner": "meridian",
+      "x": 22,
+      "y": 8,
+      "label": "MERIDIAN",
+      "name": "Meridian Sensor",
+      "footprint": {
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 2,
+        "height": 2
+      }
+    },
+    {
+      "asset": "compactHeadquarters",
+      "owner": "foundry",
+      "x": 27,
+      "y": 8,
+      "label": "FOUNDRY",
+      "name": "Foundry Headquarters",
+      "footprint": {
+        "offsetX": 0,
+        "offsetY": -1,
+        "width": 3,
+        "height": 3
+      }
+    },
+    {
+      "asset": "compactFoundry",
+      "owner": "foundry",
+      "x": 30,
+      "y": 10,
+      "name": "Compact Foundry",
+      "footprint": {
+        "offsetX": 0,
+        "offsetY": 0,
+        "width": 2,
+        "height": 2
+      }
+    }
+  ],
+  "clock": "07:31",
+  "run": "RUN 01"
+}

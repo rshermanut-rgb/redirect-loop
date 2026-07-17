@@ -1,0 +1,69 @@
+{
+  "clock": {
+    "ticksPerSecond": 10,
+    "maxFrameDeltaMs": 250,
+    "supportedSpeeds": [1, 2],
+    "defaultSpeed": 1
+  },
+  "transferableResourceIds": [
+    "biomass",
+    "iron-ore",
+    "metal-plates",
+    "circuits"
+  ],
+  "machineTypes": [
+    {
+      "id": "headquarters",
+      "kind": "static",
+      "initialState": "IDLE"
+    },
+    {
+      "id": "generator",
+      "kind": "generator",
+      "initialState": "ONLINE"
+    },
+    {
+      "id": "extractor",
+      "kind": "extractor",
+      "cycleTicks": 20,
+      "output": {
+        "resourceId": "iron-ore",
+        "quantity": 1,
+        "capacity": 8
+      }
+    },
+    {
+      "id": "smelter",
+      "kind": "processor",
+      "cycleTicks": 30,
+      "input": {
+        "resourceId": "iron-ore",
+        "quantity": 2,
+        "capacity": 8
+      },
+      "output": {
+        "resourceId": "metal-plates",
+        "quantity": 1,
+        "capacity": 8
+      }
+    },
+    {
+      "id": "storage",
+      "kind": "storage",
+      "totalCapacity": 32
+    },
+    {
+      "id": "conveyor",
+      "kind": "conveyor",
+      "initialState": "LOGISTICS NOT CONNECTED"
+    },
+    {
+      "id": "trade-station",
+      "kind": "cargo",
+      "cargo": {
+        "resourceId": "metal-plates",
+        "capacity": 4
+      }
+    }
+  ]
+}

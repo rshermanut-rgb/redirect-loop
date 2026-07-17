@@ -1,0 +1,81 @@
+{
+  "defaultScenarioId": "extractor-empty",
+  "scenarios": [
+    {
+      "id": "extractor-empty",
+      "placements": [
+        { "itemId": "generator", "anchor": { "x": 18, "y": 11 } },
+        { "itemId": "extractor", "anchor": { "x": 15, "y": 14 } }
+      ]
+    },
+    {
+      "id": "extractor-nearly-full",
+      "placements": [
+        { "itemId": "generator", "anchor": { "x": 18, "y": 11 } },
+        {
+          "itemId": "extractor",
+          "anchor": { "x": 15, "y": 14 },
+          "seed": { "inventories": { "output": { "iron-ore": 7 } } }
+        }
+      ]
+    },
+    {
+      "id": "smelter-starved",
+      "placements": [
+        { "itemId": "generator", "anchor": { "x": 18, "y": 11 } },
+        { "itemId": "smelter", "anchor": { "x": 21, "y": 13 } }
+      ]
+    },
+    {
+      "id": "smelter-running",
+      "placements": [
+        { "itemId": "generator", "anchor": { "x": 18, "y": 11 } },
+        {
+          "itemId": "smelter",
+          "anchor": { "x": 21, "y": 13 },
+          "seed": {
+            "progressTicks": 10,
+            "cycleActive": true,
+            "inventories": { "input": { "iron-ore": 2 } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "smelter-output-full",
+      "placements": [
+        { "itemId": "generator", "anchor": { "x": 18, "y": 11 } },
+        {
+          "itemId": "smelter",
+          "anchor": { "x": 21, "y": 13 },
+          "seed": {
+            "inventories": {
+              "input": { "iron-ore": 4 },
+              "output": { "metal-plates": 8 }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "machine-unpowered",
+      "placements": [
+        { "itemId": "extractor", "anchor": { "x": 15, "y": 14 } }
+      ]
+    },
+    {
+      "id": "storage-partial",
+      "placements": [
+        {
+          "itemId": "storage",
+          "anchor": { "x": 24, "y": 13 },
+          "seed": {
+            "inventories": {
+              "contents": { "iron-ore": 5, "metal-plates": 3 }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

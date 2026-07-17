@@ -1,0 +1,13 @@
+Use case: stylized-concept
+Asset type: coordinated pixel-art game asset sheet and visual foundation source
+Primary request: Create one cohesive sprite-sheet family for the static demonstration screen of a sophisticated lost Game Boy Color-era factory strategy game called Redirect Loop.
+Input images: Image 1 is a style and readability reference for chunky factory scale, machinery silhouettes, connected production, cool interface framing, and limited palette; Image 2 is a mood and lighting reference for the restrained orange/cyan anomaly contrast. Do not copy any exact artwork, layout, lettering, object, or pixel cluster from either image.
+Scene/backdrop: perfectly flat solid #ff00ff chroma-key background, uniform and textureless, for later separation of opaque pixel-art sprites.
+Subjects: a coordinated sheet containing dark water tiles, stepped coastline tiles, muted moss-and-stone terrain tiles, roads and paths, six trees and small environmental details, player headquarters, iron extractor, biomass power generator, smelter, storage building, straight and turning conveyor sections, two heavy Foundry Compact industrial buildings, and one slender Meridian Institute sensor building.
+Style/medium: true low-resolution hand-pixeled art; top-down three-quarter orthographic view on a flat 16-pixel orthogonal tile grid; chunky deliberate pixel clusters; selective near-black navy outlines; no antialiasing, gradients, blur, or high-resolution painted texture.
+Composition/framing: organized sprite-sheet rows with generous magenta gutters; each object isolated and fully visible; small tiles share one scale; standard buildings read as 2×2-tile footprints; headquarters and landmarks read as 3×3-tile footprints; roofs visible with front and right faces descending consistently.
+Lighting/mood: consistent upper-left light, hard lower-right contact shadows contained inside each sprite, calm cool industrial daylight.
+Color palette: no more than 32 opaque colors total: near-black navy, cool slate and steel, muted moss greens, earthy rust, cream highlights, player blue-white lamps, Foundry amber-red accents, Meridian cyan-mint accents, and one restrained warning orange. Do not use #ff00ff within any sprite.
+Constraints: same pixel scale, palette, perspective, outline style, light direction, and footprint rules across every asset; unique silhouettes in grayscale; no text; no logos; no watermark; no characters; no modern UI; no isometric diamond grid.
+Avoid: crude geometric placeholders, smooth vector shapes, emoji, glossy mobile-game rendering, excessive texture, unrelated decorative objects, copied reference compositions.
+

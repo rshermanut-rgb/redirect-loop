@@ -1,0 +1,20 @@
+{
+  "name": "redirect-loop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev-server.mjs",
+    "preview": "node scripts/preview-server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "verify:assets": "python scripts/verify_visual_assets.py",
+    "verify:live": "node scripts/verify_milestone_14_live.cjs",
+    "verify:live:m13": "node scripts/verify_milestone_13_live.cjs",
+    "verify:live:m12": "node scripts/verify_milestone_12_live.cjs",
+    "verify:live:m11": "node scripts/verify_milestone_11_live.cjs",
+    "verify:live:m10": "node scripts/verify_milestone_10_live.cjs",
+    "verify:live:m09": "node scripts/verify_milestone_09_live.cjs",
+    "verify:live:m08": "node scripts/verify_milestone_08_live.cjs"
+  }
+}

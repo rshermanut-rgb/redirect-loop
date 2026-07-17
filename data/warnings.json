@@ -1,0 +1,35 @@
+{
+  "initialStatus": "CALM",
+  "sourceResearch": {
+    "factionId": "MERIDIAN",
+    "requiredStatus": "UNUSUAL_READING",
+    "eventType": "MERIDIAN_ANOMALY_DETECTED",
+    "sourceContractId": "foundry-plates-01"
+  },
+  "schedule": {
+    "minimumStartTick": 4200,
+    "strictReleaseDeadline": true
+  },
+  "stages": [
+    {
+      "id": "SENSOR_PULSE",
+      "offsetTicks": 0,
+      "eventType": "WARNING_SENSOR_PULSE"
+    },
+    {
+      "id": "SKY_SHIFT",
+      "offsetTicks": 150,
+      "eventType": "WARNING_SKY_SHIFT"
+    },
+    {
+      "id": "SHADOW_PASS",
+      "offsetTicks": 300,
+      "eventType": "WARNING_SHADOW_PASS"
+    },
+    {
+      "id": "SIGNAL_BREAKUP",
+      "offsetTicks": 450,
+      "eventType": "WARNING_SIGNAL_BREAKUP"
+    }
+  ]
+}

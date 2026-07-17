@@ -1,0 +1,31 @@
+Milestone 13 coordinated catastrophe family
+
+Generator: built-in image-generation workflow
+Source: assets/visual/generated/milestone-13-catastrophe-family-source.png
+Use case: stylized-concept
+
+Style-reference inputs only (do not edit or copy their artwork):
+- assets/visual/generated/milestone-11-research-detection-family-source.png
+- assets/visual/generated/milestone-12-warning-family-source.png
+- screenshots/milestone-12-signal-breakup.png
+
+Final prompt
+------------
+Use case: stylized-concept
+Asset type: coordinated pixel-art sprite-sheet source for a 480 x 270 HTML Canvas strategy game
+Input images: Image 1 is a style reference for the established Meridian faction rendering; Image 2 is a style reference for the established warning effects; Image 3 is a live-game composition reference. Use them only to match pixel density, palette discipline, upper-left lighting, outline weight, and retro strategy-game readability. Do not copy any existing object or composition.
+Primary request: create one original coordinated catastrophe asset family showing a deterministic asteroid approach, atmospheric entry, impact, destruction, and terminal signal-loss mood.
+Scene/backdrop: perfectly flat solid #ff00ff chroma-key background, uniform edge to edge, with every sprite and panel clearly separated and generous empty spacing.
+Subject and layout: landscape source sheet. Top band: six isolated sequential asteroid-entry sprites, left to right, beginning as a small distant dark body with a restrained ember tail and ending as a large unmistakable incandescent asteroid, all in one consistent diagonal upper-right-to-lower-left trajectory and constant registered frame boxes. Middle band: five isolated impact-effect frames, left to right, from white-hot contact through a blocky amber shock front, debris, dark smoke, and terminal collapse. Bottom band: six isolated debris/dust/structural-failure clusters plus two larger rectangular environment plates: one destroyed factory-map overlay and one dark signal-lost ending background with a damaged industrial frame and quiet ember remnants. No lettering or numerals anywhere.
+Style/medium: deliberately low-resolution hand-pixelled raster art; sophisticated lost Game Boy Color-era strategy game; chunky clusters and selective detail, not smooth 16-bit painting; top-down three-quarter orthographic vocabulary for any visible machinery or ground fragments.
+Color palette: apparent 32-color master palette dominated by near-black navy, steel blue, muted gray-green, desaturated cyan, restrained ochre and amber, with orange and cream-white reserved for the impact core. Do not use #ff00ff inside any subject.
+Lighting/mood: consistent upper-left light before impact; asteroid heat becomes the exceptional upper-right catastrophe light; grave and restrained, not spectacular or celebratory.
+Constraints: hard pixel edges; no antialiasing; no gradients; no semi-transparent softness; no glow blur; no vector shapes; no modern UI; no photorealism; no text; no logos; no watermark; no gore; no copied reference artwork. Every silhouette must remain readable when downsampled to native sprite sizes. The #ff00ff background must contain no shadows, texture, reflections, floor plane, or lighting variation.
+
+Extraction policy
+-----------------
+- Use scripts/extract_milestone_13_assets.py.
+- Quantize opaque pixels to the approved 32-color master palette.
+- Use hard alpha only (0 or 255).
+- Treat the generated sheet as source material; final native assets are deterministic crops and reductions.
+- Validate native dimensions, frame uniqueness, alpha, palette, and magenta removal before use.

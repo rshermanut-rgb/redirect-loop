@@ -1,0 +1,200 @@
+{
+  "defaultScenarioId": "asteroid-visible",
+  "source": {
+    "researchDetection": {
+      "factionId": "MERIDIAN",
+      "status": "UNUSUAL_READING",
+      "eventType": "MERIDIAN_ANOMALY_DETECTED",
+      "eventId": "research-event-001",
+      "detectedTick": 3600,
+      "sourceContractId": "foundry-plates-01",
+      "sourceTradeEventId": "finale-review-trade-event-004",
+      "sourceTradeCompletedTick": 3500
+    },
+    "warningSignal": {
+      "status": "SIGNAL_BREAKUP",
+      "stageId": "SIGNAL_BREAKUP",
+      "eventType": "WARNING_SIGNAL_BREAKUP",
+      "eventId": "warning-event-004",
+      "eventTick": 4650
+    }
+  },
+  "warningStages": [
+    {
+      "id": "SENSOR_PULSE",
+      "tick": 4200,
+      "eventType": "WARNING_SENSOR_PULSE"
+    },
+    {
+      "id": "SKY_SHIFT",
+      "tick": 4350,
+      "eventType": "WARNING_SKY_SHIFT"
+    },
+    {
+      "id": "SHADOW_PASS",
+      "tick": 4500,
+      "eventType": "WARNING_SHADOW_PASS"
+    },
+    {
+      "id": "SIGNAL_BREAKUP",
+      "tick": 4650,
+      "eventType": "WARNING_SIGNAL_BREAKUP"
+    }
+  ],
+  "finaleStages": [
+    {
+      "id": "ASTEROID_VISIBLE",
+      "tick": 4660,
+      "eventType": "FINALE_ASTEROID_VISIBLE"
+    },
+    {
+      "id": "INCOMING_CONFIRMED",
+      "tick": 4680,
+      "eventType": "FINALE_INCOMING_CONFIRMED"
+    },
+    {
+      "id": "SYSTEM_FAILURE",
+      "tick": 4700,
+      "eventType": "FINALE_SYSTEM_FAILURE"
+    },
+    {
+      "id": "NEAR_IMPACT",
+      "tick": 4715,
+      "eventType": "FINALE_NEAR_IMPACT"
+    },
+    {
+      "id": "IMPACT",
+      "tick": 4720,
+      "eventType": "FINALE_IMPACT"
+    },
+    {
+      "id": "DESTROYED",
+      "tick": 4724,
+      "eventType": "FINALE_DESTROYED"
+    },
+    {
+      "id": "ENDING",
+      "tick": 4730,
+      "eventType": "FINALE_ENDING"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "asteroid-visible",
+      "targetTick": 4660,
+      "expectedStatus": "ASTEROID_VISIBLE",
+      "expectedStageId": "ASTEROID_VISIBLE",
+      "expectedEventTypes": [
+        "FINALE_ASTEROID_VISIBLE"
+      ],
+      "paused": true
+    },
+    {
+      "id": "incoming-confirmed",
+      "targetTick": 4680,
+      "expectedStatus": "INCOMING_CONFIRMED",
+      "expectedStageId": "INCOMING_CONFIRMED",
+      "expectedEventTypes": [
+        "FINALE_ASTEROID_VISIBLE",
+        "FINALE_INCOMING_CONFIRMED"
+      ],
+      "paused": true
+    },
+    {
+      "id": "near-impact",
+      "targetTick": 4715,
+      "expectedStatus": "NEAR_IMPACT",
+      "expectedStageId": "NEAR_IMPACT",
+      "expectedEventTypes": [
+        "FINALE_ASTEROID_VISIBLE",
+        "FINALE_INCOMING_CONFIRMED",
+        "FINALE_SYSTEM_FAILURE",
+        "FINALE_NEAR_IMPACT"
+      ],
+      "paused": true
+    },
+    {
+      "id": "impact",
+      "targetTick": 4720,
+      "expectedStatus": "IMPACT",
+      "expectedStageId": "IMPACT",
+      "expectedEventTypes": [
+        "FINALE_ASTEROID_VISIBLE",
+        "FINALE_INCOMING_CONFIRMED",
+        "FINALE_SYSTEM_FAILURE",
+        "FINALE_NEAR_IMPACT",
+        "FINALE_IMPACT"
+      ],
+      "paused": true
+    },
+    {
+      "id": "destroyed",
+      "targetTick": 4724,
+      "expectedStatus": "DESTROYED",
+      "expectedStageId": "DESTROYED",
+      "expectedEventTypes": [
+        "FINALE_ASTEROID_VISIBLE",
+        "FINALE_INCOMING_CONFIRMED",
+        "FINALE_SYSTEM_FAILURE",
+        "FINALE_NEAR_IMPACT",
+        "FINALE_IMPACT",
+        "FINALE_DESTROYED"
+      ],
+      "paused": true
+    },
+    {
+      "id": "ending",
+      "targetTick": 4730,
+      "expectedStatus": "ENDING",
+      "expectedStageId": "ENDING",
+      "expectedEventTypes": [
+        "FINALE_ASTEROID_VISIBLE",
+        "FINALE_INCOMING_CONFIRMED",
+        "FINALE_SYSTEM_FAILURE",
+        "FINALE_NEAR_IMPACT",
+        "FINALE_IMPACT",
+        "FINALE_DESTROYED",
+        "FINALE_ENDING"
+      ],
+      "paused": true
+    },
+    {
+      "id": "ending-reduced-motion",
+      "targetTick": 4730,
+      "expectedStatus": "ENDING",
+      "expectedStageId": "ENDING",
+      "expectedEventTypes": [
+        "FINALE_ASTEROID_VISIBLE",
+        "FINALE_INCOMING_CONFIRMED",
+        "FINALE_SYSTEM_FAILURE",
+        "FINALE_NEAR_IMPACT",
+        "FINALE_IMPACT",
+        "FINALE_DESTROYED",
+        "FINALE_ENDING"
+      ],
+      "paused": true,
+      "presentationOverrides": {
+        "reducedMotion": true
+      }
+    },
+    {
+      "id": "ending-reduced-flash",
+      "targetTick": 4730,
+      "expectedStatus": "ENDING",
+      "expectedStageId": "ENDING",
+      "expectedEventTypes": [
+        "FINALE_ASTEROID_VISIBLE",
+        "FINALE_INCOMING_CONFIRMED",
+        "FINALE_SYSTEM_FAILURE",
+        "FINALE_NEAR_IMPACT",
+        "FINALE_IMPACT",
+        "FINALE_DESTROYED",
+        "FINALE_ENDING"
+      ],
+      "paused": true,
+      "presentationOverrides": {
+        "reducedFlash": true
+      }
+    }
+  ]
+}

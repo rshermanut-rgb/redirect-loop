@@ -1,0 +1,23 @@
+# Deterministic build output and temporary staging
+/dist/
+/dist.__building/
+
+# Local development and Codex session output
+/work/
+/outputs/
+/node_modules/
+/.agents/
+/.codex/
+
+# Generated caches and logs
+**/__pycache__/
+*.py[cod]
+*.log
+
+# Private visual-direction references have unknown redistribution licenses.
+# Keep REFERENCES.md public, but do not publish the supplied images.
+/references/*.png
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db

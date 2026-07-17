@@ -1,0 +1,47 @@
+{
+  "initialStatus": "DORMANT",
+  "sourceWarning": {
+    "factionId": "MERIDIAN",
+    "requiredStatus": "SIGNAL_BREAKUP",
+    "stageId": "SIGNAL_BREAKUP",
+    "eventType": "WARNING_SIGNAL_BREAKUP",
+    "eventTick": 4650
+  },
+  "stages": [
+    {
+      "id": "ASTEROID_VISIBLE",
+      "tick": 4660,
+      "eventType": "FINALE_ASTEROID_VISIBLE"
+    },
+    {
+      "id": "INCOMING_CONFIRMED",
+      "tick": 4680,
+      "eventType": "FINALE_INCOMING_CONFIRMED"
+    },
+    {
+      "id": "SYSTEM_FAILURE",
+      "tick": 4700,
+      "eventType": "FINALE_SYSTEM_FAILURE"
+    },
+    {
+      "id": "NEAR_IMPACT",
+      "tick": 4715,
+      "eventType": "FINALE_NEAR_IMPACT"
+    },
+    {
+      "id": "IMPACT",
+      "tick": 4720,
+      "eventType": "FINALE_IMPACT"
+    },
+    {
+      "id": "DESTROYED",
+      "tick": 4724,
+      "eventType": "FINALE_DESTROYED"
+    },
+    {
+      "id": "ENDING",
+      "tick": 4730,
+      "eventType": "FINALE_ENDING"
+    }
+  ]
+}

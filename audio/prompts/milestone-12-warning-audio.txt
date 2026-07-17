@@ -1,0 +1,11 @@
+Milestone 12 audio direction
+
+- Keep ordinary production quiet: low mechanical drone, sparse repeating impulses, no melody competing with interface feedback.
+- Add a cool, restrained anomaly layer only after `SENSOR_PULSE`; increase its mix through later warning stages.
+- Use one short clean sensor ping, pitch-raised by the application for the four deterministic warning events.
+- Introduce a seamless distant low-frequency rumble at `SHADOW_PASS`; intensify it at `SIGNAL_BREAKUP` without implying the asteroid has entered.
+- Avoid explosion, impact, destruction, reset, dialogue, siren, cinematic roar, or harsh full-band noise.
+- All loops must be click-free and normalized conservatively so the later catastrophe can have much greater contrast.
+- Separate music and sound-effect gain remain player-controlled.
+
+The prototype masters are generated reproducibly by `scripts/generate_milestone_12_audio.py` as mono 22.05 kHz, 16-bit PCM WAV files. OGG/MP3 delivery conversion remains later packaging work; the browser consumes the WAV masters directly in Milestone 12.

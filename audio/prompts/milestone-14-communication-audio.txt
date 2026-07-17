@@ -1,0 +1,8 @@
+Redirect Loop — Milestone 14 coordinated communication-audio direction
+
+Create two restrained, mono handheld-era cues that sit above the quiet factory bed without sounding modern or cinematic:
+
+1. Faction communication: a short three-pulse industrial carrier, warm and mechanical, used sparingly for Foundry milestones and the fixed trade. It should remain audible at the default effects volume without competing with the warning sequence.
+2. Meridian scan: one calm scientific frequency sweep followed by a small confirmed-return tail. It should communicate an unresolved high-altitude reading, not an alarm or impact.
+
+Both cues use deterministic synthesis at 22.05 kHz, 16-bit mono PCM. Avoid speech, orchestral material, harsh clipping, stereo widening, long reverb, or sounds that imply combat, defense, persuasion, or a time loop.

@@ -1,0 +1,199 @@
+{
+  "ownerIds": ["PLAYER", "FOUNDRY", "MERIDIAN"],
+  "faction": {
+    "id": "foundry-compact",
+    "ownerId": "FOUNDRY",
+    "displayName": "Foundry Compact"
+  },
+  "defaultTimingMode": "ordinary",
+  "timingModes": [
+    {
+      "id": "ordinary",
+      "phase1Tick": 450,
+      "phase2Tick": 1050,
+      "phase3Tick": 1800,
+      "phase4MinimumTick": 2400,
+      "constructionDurationOverrideTicks": null
+    },
+    {
+      "id": "accelerated",
+      "phase1Tick": 10,
+      "phase2Tick": 60,
+      "phase3Tick": 140,
+      "phase4MinimumTick": 240,
+      "constructionDurationOverrideTicks": 10
+    }
+  ],
+  "phaseDefinitions": [
+    {
+      "phase": 0,
+      "id": "CORE_ONLINE",
+      "label": "CORE ONLINE",
+      "eventType": "FOUNDRY_CORE_ONLINE",
+      "nextObjective": "EXTRACTION EXPANSION"
+    },
+    {
+      "phase": 1,
+      "id": "EXTRACTION_EXPANSION",
+      "label": "EXTRACTION EXPANSION",
+      "eventType": "FOUNDRY_EXTRACTION_STARTED",
+      "nextObjective": "PROCESSING EXPANSION"
+    },
+    {
+      "phase": 2,
+      "id": "PROCESSING_EXPANSION",
+      "label": "PROCESSING EXPANSION",
+      "eventType": "FOUNDRY_PROCESSING_STARTED",
+      "nextObjective": "STORAGE AND ANNEX"
+    },
+    {
+      "phase": 3,
+      "id": "STORAGE_AND_ANNEX",
+      "label": "STORAGE AND ANNEX",
+      "eventType": null,
+      "nextObjective": "STORE 3 METAL PLATES"
+    },
+    {
+      "phase": 4,
+      "id": "TRADE_READY",
+      "label": "TRADE READY",
+      "eventType": "FOUNDRY_TRADE_READY",
+      "nextObjective": "TRADE CHANNEL AVAILABLE"
+    }
+  ],
+  "baseEconomy": {
+    "power": { "supply": 4, "demand": 0 },
+    "initialStockpile": {
+      "capacity": 8,
+      "quantities": { "iron-ore": 2, "metal-plates": 1 }
+    },
+    "structureBindings": [
+      {
+        "name": "Foundry Headquarters",
+        "role": "CORE",
+        "buildingType": "headquarters"
+      },
+      {
+        "name": "Compact Foundry",
+        "role": "POWER",
+        "buildingType": "generator"
+      }
+    ]
+  },
+  "territory": {
+    "id": "foundry-core-territory",
+    "ownerId": "FOUNDRY",
+    "placementMessage": "FACTION TERRITORY — FOUNDRY",
+    "rows": [
+      { "y": 7, "ranges": [[26, 31]] },
+      { "y": 8, "ranges": [[25, 29], [31, 31]] },
+      { "y": 9, "ranges": [[25, 31]] },
+      { "y": 10, "ranges": [[30, 31]] },
+      { "y": 11, "ranges": [[22, 31]] },
+      { "y": 12, "ranges": [[22, 31]] }
+    ],
+    "annexRows": [
+      { "y": 13, "ranges": [[30, 31]] },
+      { "y": 14, "ranges": [[30, 31]] }
+    ],
+    "reservedSiteIds": [
+      "foundry-extractor",
+      "foundry-ore-belt",
+      "foundry-smelter",
+      "foundry-plate-belt",
+      "foundry-storage",
+      "foundry-export-annex"
+    ]
+  },
+  "sites": [
+    {
+      "id": "foundry-extractor",
+      "phase": 1,
+      "buildingType": "extractor",
+      "ownerId": "FOUNDRY",
+      "anchor": { "x": 22, "y": 11 },
+      "footprint": { "width": 2, "height": 2 },
+      "direction": null,
+      "constructionDurationTicks": 40,
+      "prerequisitePhase": 0,
+      "fallback": "WAIT_FOR_CLEAR_SITE",
+      "powerDemand": 2,
+      "resourceNode": { "resourceId": "iron-ore", "tile": { "x": 23, "y": 12 } }
+    },
+    {
+      "id": "foundry-ore-belt",
+      "phase": 1,
+      "buildingType": "conveyor",
+      "ownerId": "FOUNDRY",
+      "anchor": { "x": 24, "y": 12 },
+      "footprint": { "width": 1, "height": 1 },
+      "direction": "EAST",
+      "constructionDurationTicks": 20,
+      "prerequisitePhase": 0,
+      "fallback": "WAIT_FOR_CLEAR_SITE",
+      "powerDemand": 0,
+      "resourceNode": null
+    },
+    {
+      "id": "foundry-smelter",
+      "phase": 2,
+      "buildingType": "smelter",
+      "ownerId": "FOUNDRY",
+      "anchor": { "x": 25, "y": 11 },
+      "footprint": { "width": 2, "height": 2 },
+      "direction": null,
+      "constructionDurationTicks": 60,
+      "prerequisitePhase": 1,
+      "fallback": "WAIT_FOR_CLEAR_SITE",
+      "powerDemand": 2,
+      "resourceNode": null
+    },
+    {
+      "id": "foundry-plate-belt",
+      "phase": 2,
+      "buildingType": "conveyor",
+      "ownerId": "FOUNDRY",
+      "anchor": { "x": 27, "y": 12 },
+      "footprint": { "width": 1, "height": 1 },
+      "direction": "EAST",
+      "constructionDurationTicks": 20,
+      "prerequisitePhase": 1,
+      "fallback": "WAIT_FOR_CLEAR_SITE",
+      "powerDemand": 0,
+      "resourceNode": null
+    },
+    {
+      "id": "foundry-storage",
+      "phase": 3,
+      "buildingType": "storage",
+      "ownerId": "FOUNDRY",
+      "anchor": { "x": 28, "y": 11 },
+      "footprint": { "width": 2, "height": 2 },
+      "direction": null,
+      "constructionDurationTicks": 60,
+      "prerequisitePhase": 2,
+      "fallback": "WAIT_FOR_CLEAR_SITE",
+      "powerDemand": 0,
+      "resourceNode": null
+    },
+    {
+      "id": "foundry-export-annex",
+      "phase": 3,
+      "buildingType": "annex",
+      "ownerId": "FOUNDRY",
+      "anchor": { "x": 30, "y": 13 },
+      "footprint": { "width": 2, "height": 2 },
+      "direction": null,
+      "constructionDurationTicks": 80,
+      "prerequisitePhase": 2,
+      "fallback": "WAIT_FOR_CLEAR_SITE",
+      "powerDemand": 0,
+      "resourceNode": null
+    }
+  ],
+  "tradeReady": {
+    "storageSiteId": "foundry-storage",
+    "resourceId": "metal-plates",
+    "requiredQuantity": 3
+  }
+}

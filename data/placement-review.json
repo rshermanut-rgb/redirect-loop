@@ -1,0 +1,228 @@
+{
+  "milestone": 4,
+  "defaultCaseId": "menu-open",
+  "items": [
+    {
+      "id": "generator",
+      "name": "BIOMASS GENERATOR",
+      "iconAsset": "buildIconGenerator",
+      "ghostAsset": "ghostGenerator",
+      "worldAsset": "biomassGenerator",
+      "shortcut": "1",
+      "footprint": { "width": 2, "height": 2 },
+      "purpose": "SUPPLIES POWER",
+      "requirement": "OPEN GROUND"
+    },
+    {
+      "id": "extractor",
+      "name": "IRON EXTRACTOR",
+      "iconAsset": "buildIconExtractor",
+      "ghostAsset": "ghostExtractor",
+      "worldAsset": "ironExtractor",
+      "shortcut": "2",
+      "footprint": { "width": 2, "height": 2 },
+      "purpose": "EXTRACTS IRON",
+      "requirement": "IRON DEPOSIT"
+    },
+    {
+      "id": "smelter",
+      "name": "SMELTER",
+      "iconAsset": "buildIconSmelter",
+      "ghostAsset": "ghostSmelter",
+      "worldAsset": "smelter",
+      "shortcut": "3",
+      "footprint": { "width": 2, "height": 2 },
+      "purpose": "MAKES IRON PLATES",
+      "requirement": "OPEN GROUND"
+    },
+    {
+      "id": "storage",
+      "name": "STORAGE",
+      "iconAsset": "buildIconStorage",
+      "ghostAsset": "ghostStorage",
+      "worldAsset": "storage",
+      "shortcut": "4",
+      "footprint": { "width": 2, "height": 2 },
+      "purpose": "HOLDS MATERIALS",
+      "requirement": "OPEN GROUND"
+    },
+    {
+      "id": "conveyor",
+      "name": "CONVEYOR",
+      "iconAsset": "buildIconConveyor",
+      "ghostAsset": "ghostConveyor",
+      "worldAsset": "conveyor",
+      "worldFrame": 0,
+      "shortcut": "5",
+      "footprint": { "width": 1, "height": 1 },
+      "purpose": "MOVES ITEMS",
+      "requirement": "OPEN GROUND"
+    },
+    {
+      "id": "trade-station",
+      "name": "TRADE STATION",
+      "iconAsset": "buildIconTradeStation",
+      "ghostAsset": "ghostTradeStation",
+      "worldAsset": "tradeStation",
+      "worldFrame": 0,
+      "shortcut": "6",
+      "footprint": { "width": 2, "height": 2 },
+      "purpose": "DELIVERS PLATES",
+      "requirement": "OPEN GROUND"
+    }
+  ],
+  "cancel": {
+    "id": "cancel",
+    "name": "CANCEL PLACEMENT",
+    "iconAsset": "buildIconCancel",
+    "shortcut": "ESC",
+    "purpose": "CANCEL CURRENT ITEM",
+    "requirement": "PRESS AGAIN TO CLOSE"
+  },
+  "layout": {
+    "menu": { "x": 16, "y": 208, "width": 352, "height": 46 },
+    "openButton": { "x": 356, "y": 208, "width": 12, "height": 28 },
+    "slots": { "x": 24, "y": 216, "size": 20, "stride": 22, "count": 7 },
+    "shortcutsY": 240,
+    "text": { "x": 188, "line1Y": 216, "line2Y": 229, "line3Y": 242, "maxX": 368 }
+  },
+  "cases": [
+    {
+      "id": "menu-closed",
+      "menuOpen": false,
+      "instruction": "P OPEN REVIEW"
+    },
+    {
+      "id": "menu-open",
+      "menuOpen": true,
+      "selectedItemId": "generator",
+      "hoveredItemId": "extractor",
+      "unavailableItemIds": ["storage"],
+      "instruction": "1-6 SELECT  ESC CLOSE"
+    },
+    {
+      "id": "menu-hover",
+      "menuOpen": true,
+      "hoveredItemId": "smelter",
+      "instruction": "HOVER COMPONENT STATE"
+    },
+    {
+      "id": "menu-selected",
+      "menuOpen": true,
+      "selectedItemId": "generator",
+      "instruction": "MOVE CURSOR  ESC CANCEL"
+    },
+    {
+      "id": "ghost-neutral",
+      "menuOpen": true,
+      "selectedItemId": "storage",
+      "instruction": "NEUTRAL GHOST PREVIEW",
+      "preview": {
+        "itemId": "storage",
+        "tile": { "x": 27, "y": 14 },
+        "ghostFrame": 0
+      }
+    },
+    {
+      "id": "generator-valid",
+      "menuOpen": true,
+      "selectedItemId": "generator",
+      "instruction": "VALID OPEN GROUND",
+      "preview": {
+        "itemId": "generator",
+        "tile": { "x": 18, "y": 11 },
+        "ghostFrame": 1,
+        "overlayAssets": ["footprintBuildingValid"],
+        "cursorFrame": 0
+      }
+    },
+    {
+      "id": "generator-invalid",
+      "menuOpen": true,
+      "selectedItemId": "generator",
+      "instruction": "INVALID WATER TILE",
+      "preview": {
+        "itemId": "generator",
+        "tile": { "x": 7, "y": 7 },
+        "ghostFrame": 2,
+        "overlayAssets": ["footprintBuildingInvalid"],
+        "cursorFrame": 1
+      }
+    },
+    {
+      "id": "generator-occupied",
+      "menuOpen": true,
+      "selectedItemId": "generator",
+      "instruction": "BLOCKED BY OCCUPANCY",
+      "preview": {
+        "itemId": "generator",
+        "tile": { "x": 10, "y": 12 },
+        "ghostFrame": 2,
+        "overlayAssets": ["footprintOccupied", "footprintBuildingInvalid"],
+        "cursorFrame": 1
+      }
+    },
+    {
+      "id": "extractor-valid",
+      "menuOpen": true,
+      "selectedItemId": "extractor",
+      "instruction": "IRON DEPOSIT MATCH",
+      "preview": {
+        "itemId": "extractor",
+        "tile": { "x": 15, "y": 14 },
+        "ghostFrame": 1,
+        "overlayAssets": ["footprintBuildingValid"],
+        "cursorFrame": 0
+      }
+    },
+    {
+      "id": "extractor-invalid",
+      "menuOpen": true,
+      "selectedItemId": "extractor",
+      "instruction": "IRON DEPOSIT REQUIRED",
+      "preview": {
+        "itemId": "extractor",
+        "tile": { "x": 19, "y": 11 },
+        "ghostFrame": 2,
+        "overlayAssets": ["footprintDepositRequired", "footprintBuildingInvalid"],
+        "cursorFrame": 1
+      }
+    },
+    {
+      "id": "conveyor-preview",
+      "menuOpen": true,
+      "selectedItemId": "conveyor",
+      "instruction": "CONVEYOR DIRECTION",
+      "preview": {
+        "itemId": "conveyor",
+        "tile": { "x": 20, "y": 12 },
+        "ghostFrame": 1,
+        "overlayAssets": ["footprintConveyorValid"],
+        "cursorFrame": 2
+      }
+    },
+    {
+      "id": "conveyor-invalid",
+      "menuOpen": true,
+      "selectedItemId": "conveyor",
+      "instruction": "CONVEYOR TILE BLOCKED",
+      "preview": {
+        "itemId": "conveyor",
+        "tile": { "x": 20, "y": 10 },
+        "ghostFrame": 2,
+        "overlayAssets": ["footprintConveyorInvalid"],
+        "cursorFrame": 1
+      }
+    },
+    {
+      "id": "cancel-placement",
+      "menuOpen": true,
+      "hoveredItemId": "cancel",
+      "instruction": "ESC CANCEL PLACEMENT",
+      "preview": {
+        "tile": { "x": 20, "y": 12 },
+        "cursorFrame": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Use case: stylized-concept
+Asset type: coordinated pixel-art game interface sheet
+Primary request: Create a matching interface-and-icon sprite sheet for the same Redirect Loop static demonstration screen, using the exact visual language of the coordinated world-and-buildings family.
+Input images: Image 1 is the already-generated world-and-buildings family and is the binding source for palette, pixel scale, outline weight, upper-left light, and faction accents. Images 2 and 3 are reference-only visual direction; do not copy their exact interface, lettering, icons, or pixel clusters.
+Scene/backdrop: perfectly flat solid #ff00ff chroma-key background, uniform and textureless, for later separation of opaque pixel-art sprites.
+Subjects: one dark navy equipment-console interface frame sized conceptually for a 480×270 game screen with a 40-pixel bottom status band; five distinct 12×12-style resource icons for construction materials, power, iron ore, iron plates, and sensor components; three simple faction markers for player, Foundry Compact, and Meridian Institute; one tiny asteroid-warning indicator; small inset panel corners, separators, and status lamps.
+Style/medium: true low-resolution hand-pixeled UI art; chunky pixel clusters; selective near-black navy outlines; clipped square corners; one-pixel cream and cool-steel highlights; no antialiasing, gradients, blur, or modern web-card styling.
+Composition/framing: clean sprite-sheet rows with generous magenta gutters; every icon isolated, centered, and legible at native scale; interface pieces shown flat and front-facing while matching the world palette.
+Lighting/mood: restrained equipment-panel lighting with subtle upper-left highlights; warning indicator uses a small controlled orange accent.
+Color palette: reuse only the world family's 32-color master palette; do not use #ff00ff within any sprite.
+Constraints: no words, numbers, logos, watermark, emoji, vector icons, circles used as generic badges, glossy effects, or unrelated imagery. Icons must communicate through distinctive pixel silhouettes rather than color alone.
+Avoid: modern website components, rounded cards, neon cyberpunk overload, copied reference icons, inconsistent scale or palette.
+

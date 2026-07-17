@@ -1,0 +1,90 @@
+{
+  "defaultScenarioId": "monitoring",
+  "schedule": {
+    "earliestTick": 3600,
+    "delayAfterPrerequisiteTicks": 20,
+    "prerequisiteEventType": "TRADE_CONTRACT_COMPLETED",
+    "detectionEventType": "MERIDIAN_ANOMALY_DETECTED",
+    "initialStatus": "MONITORING",
+    "detectedStatus": "UNUSUAL_READING"
+  },
+  "scenarios": [
+    {
+      "id": "monitoring",
+      "targetTick": 0,
+      "tradeCompletedTick": null,
+      "expectedStatus": "MONITORING",
+      "expectedResponseTick": null,
+      "expectedWaitingForTrade": false,
+      "expectedEventTypes": [],
+      "paused": false,
+      "reset": false
+    },
+    {
+      "id": "waiting-for-trade",
+      "targetTick": 3600,
+      "tradeCompletedTick": null,
+      "expectedStatus": "MONITORING",
+      "expectedResponseTick": null,
+      "expectedWaitingForTrade": true,
+      "expectedEventTypes": [],
+      "paused": false,
+      "reset": false
+    },
+    {
+      "id": "scheduled-response",
+      "targetTick": 3500,
+      "tradeCompletedTick": 3500,
+      "expectedStatus": "MONITORING",
+      "expectedResponseTick": 3600,
+      "expectedWaitingForTrade": false,
+      "expectedEventTypes": [],
+      "paused": false,
+      "reset": false
+    },
+    {
+      "id": "unusual-reading",
+      "targetTick": 3600,
+      "tradeCompletedTick": 3500,
+      "expectedStatus": "UNUSUAL_READING",
+      "expectedResponseTick": 3600,
+      "expectedWaitingForTrade": false,
+      "expectedEventTypes": ["MERIDIAN_ANOMALY_DETECTED"],
+      "paused": true,
+      "reset": false
+    },
+    {
+      "id": "paused-before-detection",
+      "targetTick": 3599,
+      "tradeCompletedTick": 3500,
+      "expectedStatus": "MONITORING",
+      "expectedResponseTick": 3600,
+      "expectedWaitingForTrade": false,
+      "expectedEventTypes": [],
+      "paused": true,
+      "reset": false
+    },
+    {
+      "id": "late-trade-response",
+      "targetTick": 3720,
+      "tradeCompletedTick": 3700,
+      "expectedStatus": "UNUSUAL_READING",
+      "expectedResponseTick": 3720,
+      "expectedWaitingForTrade": false,
+      "expectedEventTypes": ["MERIDIAN_ANOMALY_DETECTED"],
+      "paused": true,
+      "reset": false
+    },
+    {
+      "id": "reset",
+      "targetTick": 0,
+      "tradeCompletedTick": null,
+      "expectedStatus": "MONITORING",
+      "expectedResponseTick": null,
+      "expectedWaitingForTrade": false,
+      "expectedEventTypes": [],
+      "paused": false,
+      "reset": true
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "defaultScenarioId": "straight-eastbound",
+  "scenarios": [
+    {
+      "id": "straight-eastbound",
+      "placements": [
+        {
+          "itemId": "conveyor",
+          "anchor": { "x": 17, "y": 12 },
+          "direction": "EAST",
+          "seed": { "item": { "resourceId": "iron-ore", "movementProgressTicks": 0 } }
+        },
+        { "itemId": "conveyor", "anchor": { "x": 18, "y": 12 }, "direction": "EAST" },
+        { "itemId": "conveyor", "anchor": { "x": 19, "y": 12 }, "direction": "EAST" }
+      ]
+    },
+    {
+      "id": "northbound-line",
+      "placements": [
+        {
+          "itemId": "conveyor",
+          "anchor": { "x": 18, "y": 15 },
+          "direction": "NORTH",
+          "seed": { "item": { "resourceId": "iron-ore", "movementProgressTicks": 0 } }
+        },
+        { "itemId": "conveyor", "anchor": { "x": 18, "y": 14 }, "direction": "NORTH" },
+        { "itemId": "conveyor", "anchor": { "x": 18, "y": 13 }, "direction": "NORTH" }
+      ]
+    },
+    {
+      "id": "corner-path",
+      "placements": [
+        {
+          "itemId": "conveyor",
+          "anchor": { "x": 17, "y": 14 },
+          "direction": "EAST",
+          "seed": { "item": { "resourceId": "iron-ore", "movementProgressTicks": 0 } }
+        },
+        { "itemId": "conveyor", "anchor": { "x": 18, "y": 14 }, "direction": "NORTH" },
+        { "itemId": "conveyor", "anchor": { "x": 18, "y": 13 }, "direction": "NORTH" }
+      ]
+    },
+    {
+      "id": "extractor-output",
+      "placements": [
+        { "itemId": "generator", "anchor": { "x": 18, "y": 11 } },
+        {
+          "itemId": "extractor",
+          "anchor": { "x": 15, "y": 13 },
+          "seed": { "inventories": { "output": { "iron-ore": 1 } } }
+        },
+        { "itemId": "conveyor", "anchor": { "x": 17, "y": 14 }, "direction": "EAST" }
+      ]
+    },
+    {
+      "id": "conveyor-to-smelter",
+      "placements": [
+        { "itemId": "generator", "anchor": { "x": 18, "y": 11 } },
+        { "itemId": "smelter", "anchor": { "x": 21, "y": 13 } },
+        {
+          "itemId": "conveyor",
+          "anchor": { "x": 20, "y": 14 },
+          "direction": "EAST",
+          "seed": { "item": { "resourceId": "iron-ore", "movementProgressTicks": 9 } }
+        }
+      ]
+    },
+    {
+      "id": "smelter-to-storage",
+      "placements": [
+        {
+          "itemId": "smelter",
+          "anchor": { "x": 21, "y": 13 },
+          "seed": { "inventories": { "output": { "metal-plates": 1 } } }
+        },
+        { "itemId": "conveyor", "anchor": { "x": 23, "y": 14 }, "direction": "EAST" },
+        { "itemId": "conveyor", "anchor": { "x": 24, "y": 14 }, "direction": "EAST" },
+        { "itemId": "storage", "anchor": { "x": 25, "y": 13 } }
+      ]
+    },
+    {
+      "id": "blocked-destination",
+      "placements": [
+        {
+          "itemId": "conveyor",
+          "anchor": { "x": 17, "y": 12 },
+          "direction": "EAST",
+          "seed": { "item": { "resourceId": "iron-ore", "movementProgressTicks": 9 } }
+        },
+        {
+          "itemId": "conveyor",
+          "anchor": { "x": 18, "y": 12 },
+          "direction": "EAST",
+          "seed": { "item": { "resourceId": "metal-plates", "movementProgressTicks": 0 } }
+        }
+      ]
+    },
+    {
+      "id": "full-smelter-input",
+      "placements": [
+        {
+          "itemId": "smelter",
+          "anchor": { "x": 21, "y": 13 },
+          "seed": { "inventories": { "input": { "iron-ore": 8 } } }
+        },
+        {
+          "itemId": "conveyor",
+          "anchor": { "x": 20, "y": 14 },
+          "direction": "EAST",
+          "seed": { "item": { "resourceId": "iron-ore", "movementProgressTicks": 9 } }
+        }
+      ]
+    },
+    {
+      "id": "full-storage",
+      "placements": [
+        {
+          "itemId": "storage",
+          "anchor": { "x": 25, "y": 13 },
+          "seed": { "inventories": { "contents": { "iron-ore": 16, "metal-plates": 16 } } }
+        },
+        {
+          "itemId": "conveyor",
+          "anchor": { "x": 24, "y": 14 },
+          "direction": "EAST",
+          "seed": { "item": { "resourceId": "metal-plates", "movementProgressTicks": 9 } }
+        }
+      ]
+    },
+    {
+      "id": "invalid-resource-smelter",
+      "placements": [
+        { "itemId": "smelter", "anchor": { "x": 21, "y": 13 } },
+        {
+          "itemId": "conveyor",
+          "anchor": { "x": 20, "y": 14 },
+          "direction": "EAST",
+          "seed": { "item": { "resourceId": "metal-plates", "movementProgressTicks": 9 } }
+        }
+      ]
+    },
+    {
+      "id": "two-sources-one-destination",
+      "placements": [
+        {
+          "itemId": "conveyor",
+          "anchor": { "x": 17, "y": 13 },
+          "direction": "EAST",
+          "seed": { "item": { "resourceId": "iron-ore", "movementProgressTicks": 9 } }
+        },
+        {
+          "itemId": "conveyor",
+          "anchor": { "x": 18, "y": 12 },
+          "direction": "SOUTH",
+          "seed": { "item": { "resourceId": "metal-plates", "movementProgressTicks": 9 } }
+        },
+        { "itemId": "conveyor", "anchor": { "x": 18, "y": 13 }, "direction": "EAST" }
+      ]
+    },
+    {
+      "id": "complete-chain",
+      "placements": [
+        { "itemId": "generator", "anchor": { "x": 18, "y": 11 } },
+        { "itemId": "extractor", "anchor": { "x": 15, "y": 13 } },
+        { "itemId": "conveyor", "anchor": { "x": 17, "y": 14 }, "direction": "EAST" },
+        { "itemId": "conveyor", "anchor": { "x": 18, "y": 14 }, "direction": "EAST" },
+        { "itemId": "conveyor", "anchor": { "x": 19, "y": 14 }, "direction": "EAST" },
+        { "itemId": "conveyor", "anchor": { "x": 20, "y": 14 }, "direction": "EAST" },
+        { "itemId": "smelter", "anchor": { "x": 21, "y": 13 } },
+        { "itemId": "conveyor", "anchor": { "x": 23, "y": 14 }, "direction": "EAST" },
+        { "itemId": "conveyor", "anchor": { "x": 24, "y": 14 }, "direction": "EAST" },
+        { "itemId": "storage", "anchor": { "x": 25, "y": 13 } }
+      ]
+    }
+  ]
+}

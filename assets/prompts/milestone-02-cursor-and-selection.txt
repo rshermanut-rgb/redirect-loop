@@ -1,0 +1,9 @@
+Use case: stylized-concept
+Asset type: coordinated pixel-art game cursor sprite sheet for Redirect Loop
+Input images: Image 1 is the approved interface-and-icons style reference; Image 2 is the approved live game-screen context reference. Use them only for palette, pixel density, outline language, and interface mood. Do not copy individual artwork.
+Primary request: Create one compact family of exactly four distinct strategy-game cursor states: (1) a default navigation pointer, (2) a quiet terrain-hover tile frame, (3) a brighter selectable-tile frame, and (4) a camera-drag cursor with a firm four-direction grip motif. Each must remain readable when reduced to an 18 × 18 pixel cell.
+Scene/backdrop: perfectly flat solid #ff00ff chroma-key background, with no shadows, gradients, texture, floor plane, reflections, or lighting variation.
+Style/medium: sophisticated Game Boy Color-era pixel art; chunky deliberate pixel clusters; selective near-black navy outline; upper-left cream highlight; cool steel midtones; restrained cyan interaction accent; no smooth vector edges.
+Composition/framing: arrange the four states in one evenly spaced 2 × 2 grid, one centered cursor per quadrant, generous empty chroma-key space around every state, no overlap, no divider lines.
+Color palette: use only near-black navy, cool steel gray, interface cream, muted cyan, and at most one amber status pixel; never use #ff00ff inside a cursor.
+Constraints: exactly four cursor states and no additional icons; bold simple silhouettes; consistent scale and outline weight; no text, labels, numbers, logos, watermark, antialiasing, blur, glow, gradients, cast shadows, modern mouse-pointer styling, CSS-like geometry, or background scene elements.
